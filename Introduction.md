@@ -1,4 +1,4 @@
-# Introduction
+## What is the rules framework
 
 Rules.Framework is a generic framework that allows defining and evaluating rules for complex business scenarios.
 
