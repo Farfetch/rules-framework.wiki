@@ -1,8 +1,10 @@
+This page focus on how to create and add rules using Rules.Framework. It disposes of a rule build fluent API, to provide a near-natural language experience for whomever is creating rule programmatically.
+
 # Creating a rule
 
 ## The RuleBuilder API
 
-The `RuleBuilder` API is currently the only way to build new rules for adding to Rules Engine. It has a fluent API in order to make rule building an easy, natural and comprehensive development experience.
+The `RuleBuilder` API is currently the only way to build new rules for adding to Rules Engine. It has a fluent API in order to make rule building an easy and comprehensive development experience.
 
 At this point, you should have defined your content type and condition type, and built your rules engine instance. If you haven't done so, please take a look at [getting started](getting-started.md) first.
 
